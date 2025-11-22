@@ -1,0 +1,615 @@
+{"epg_id": "8345", "name": "beIN Sports HDTV (Spanish) (beINHD)"}
+{"epg_id": "8359", "name": "Nick Music (NICM)"}
+{"epg_id": "8388", "name": "ATN - Cricket Plus"}
+{"epg_id": "8396", "name": "AMC+"}
+{"epg_id": "8400", "name": "MoviePlex East (MPLEX)"}
+{"epg_id": "8423", "name": "New England Sports Network HDTV (NESNHD)"}
+{"epg_id": "8426", "name": "MGM+ Drive-In (MGM+DI)"}
+{"epg_id": "8506", "name": "A Wealth of Entertainment HDTV (AWEHD)"}
+{"epg_id": "8543", "name": "WeatherNation HDTV (WTHRN)"}
+{"epg_id": "8565", "name": "MLB Network HDTV (DISH) (MLBHD)"}
+{"epg_id": "8680", "name": "GAME+"}
+{"epg_id": "8681", "name": "Baby TV (Dish) (BABYT)"}
+{"epg_id": "8684", "name": "Hollywood Suite 70s"}
+{"epg_id": "8699", "name": "The Fight Network (United States) (TFN)"}
+{"epg_id": "8730", "name": "MGM+ Hits HDTV (East) (MGM+HTHD)"}
+{"epg_id": "8821", "name": "Willow Cricket HDTV (WILLOWHD)"}
+{"epg_id": "8841", "name": "Showtime FamilyZone (East) (SHOFe)"}
+{"epg_id": "8876", "name": "Recipe.TV HDTV (RCPHD)"}
+{"epg_id": "8889", "name": "NBC Sports Philadelphia Plus (NBCSPA+)"}
+{"epg_id": "8895", "name": "BET Jams (BETJ)"}
+{"epg_id": "8928", "name": "World Fishing Network (US) (WFN)"}
+{"epg_id": "8935", "name": "MGM+ HDTV (East) (MGM+HD)"}
+{"epg_id": "8944", "name": "DOGTV (DOGTV)"}
+{"epg_id": "9025", "name": "NBC Sports Philadelphia HDTV (NBCSPAHD)"}
+{"epg_id": "9045", "name": "MGM+ Marquee HDTV (East) (MGM+MRQ)"}
+{"epg_id": "9082", "name": "Hollywood Suite 80s"}
+{"epg_id": "9085", "name": "Hollywood Suite On Demand"}
+{"epg_id": "9101", "name": "RetroPlex HDTV (RETROHD)"}
+{"epg_id": "9102", "name": "IndiePlex HDTV (INDIEHD)"}
+{"epg_id": "25513", "name": "Real Americas Voice"}
+{"epg_id": "146984", "name": "Monumental Sports Network 2"}
+{"epg_id": "146985", "name": "Monumental Sports Network"}
+{"epg_id": "153979", "name": "Cine Mexicano"}
+{"epg_id": "166652", "name": "3ABN"}
+{"epg_id": "166678", "name": "3ABN Kids Network"}
+{"epg_id": "167443", "name": "3ABN Dare to Dream Network"}
+{"epg_id": "167451", "name": "3ABN Proclaim Network"}
+{"epg_id": "167481", "name": "3ABN International Network"}
+{"epg_id": "167483", "name": "3ABN Latino Network"}
+{"epg_id": "170666", "name": "3ABN Praise Him Music"}
+{"epg_id": "179537", "name": "EWTN Espanol"}
+{"epg_id": "199893", "name": "ROOT Sports Northwest PLUS"}
+{"epg_id": "309490", "name": "Spectrum Sportsnet Lakers"}
+{"epg_id": "313786", "name": "Scripps News Channel"}
+{"epg_id": "313826", "name": "Spectrum Sportsnet Dodgers"}
+{"epg_id": "315953", "name": "Curiosity Channel(Stream)"}
+{"epg_id": "315964", "name": "Posi TV (POSITIVE TV)"}
+{"epg_id": "334243", "name": "Pets TV"}
+{"epg_id": "335475", "name": "Cars TV"}
+{"epg_id": "335478", "name": "Court TV US"}
+{"epg_id": "335479", "name": "The Africa Channel"}
+{"epg_id": "335485", "name": "Cheddar News"}
+{"epg_id": "350612", "name": "i24 News"}
+{"epg_id": "393949", "name": "CW Plus Central"}
+{"epg_id": "393950", "name": "CW Plus Mountain"}
+{"epg_id": "393951", "name": "CW Plus East"}
+{"epg_id": "393952", "name": "CW Plus Pacific"}
+{"epg_id": "394758", "name": "ATN Movies"}
+{"epg_id": "397834", "name": "Chicago Sports Network"}
+{"epg_id": "397835", "name": "Chicago Sports Network Plus"}
+{"epg_id": "399929", "name": "ION Plus TV"}
+{"epg_id": "399930", "name": "ABC NEWS"}
+{"epg_id": "400141", "name": "CSPAN3"}
+{"epg_id": "401806", "name": "CDINA Cinema Dinamita"}
+{"epg_id": "401811", "name": "EARTHX EarthxTV"}
+{"epg_id": "403434", "name": "DirecTV MLS Direct Kick (473)"}
+{"epg_id": "403435", "name": "Telemundo  - Eastern Feed"}
+{"epg_id": "403437", "name": "World Harvest Television"}
+{"epg_id": "403438", "name": "Nickelodeon USA - Pacific Feed"}
+{"epg_id": "403439", "name": "Atres Series"}
+{"epg_id": "403440", "name": "CBS (KCBS) Los Angeles, CA"}
+{"epg_id": "403441", "name": "Cinemax on Demand"}
+{"epg_id": "403442", "name": "DirecTV MLS Direct Kick (476)"}
+{"epg_id": "403443", "name": "NHL Network USA"}
+{"epg_id": "403444", "name": "The Word Network"}
+{"epg_id": "403446", "name": "HSN  - Home Shopping Network"}
+{"epg_id": "403447", "name": "SNY: SportsNet New York (Comcast)"}
+{"epg_id": "403448", "name": "EWTN USA"}
+{"epg_id": "403450", "name": "TMC on Demand"}
+{"epg_id": "403452", "name": "Nuestra Tele"}
+{"epg_id": "403453", "name": "DirecTV Sports 705"}
+{"epg_id": "403455", "name": "FUSE TV - Eastern feed"}
+{"epg_id": "403456", "name": "So Yummy"}
+{"epg_id": "403457", "name": "Fox Sports 2"}
+{"epg_id": "403458", "name": "DirecTV MLB Extra Innings (744)"}
+{"epg_id": "403459", "name": "DirecTV Sports 718"}
+{"epg_id": "403461", "name": "Cartoon Network USA - Eastern Feed"}
+{"epg_id": "403462", "name": "Hope Channel"}
+{"epg_id": "403464", "name": "Free Speech Network"}
+{"epg_id": "403465", "name": "TMC (US) - Pacific Feed"}
+{"epg_id": "403466", "name": "DirecTV NHL Center Ice (774) HD"}
+{"epg_id": "403468", "name": "Next Level Sports"}
+{"epg_id": "403469", "name": "PBS - Network HD - Eastern"}
+{"epg_id": "403470", "name": "MSNBC USA"}
+{"epg_id": "403471", "name": "DirecTV MLB Extra Innings (749)"}
+{"epg_id": "403472", "name": "Hallmark Mystery Eastern - HD"}
+{"epg_id": "403473", "name": "NBC Sports Bay Area/California Plus"}
+{"epg_id": "403474", "name": "RTVi"}
+{"epg_id": "403475", "name": "DirecTV Sports 706"}
+{"epg_id": "403476", "name": "ViendoMovies"}
+{"epg_id": "403477", "name": "HBO Signature (HBO 3) - Eastern"}
+{"epg_id": "403478", "name": "Altitude 2"}
+{"epg_id": "403479", "name": "MSG Plus - Syracuse"}
+{"epg_id": "403480", "name": "Starz Encore Action - Eastern"}
+{"epg_id": "403482", "name": "DirecTV NHL Center Ice (779)"}
+{"epg_id": "403483", "name": "Universal Kids"}
+{"epg_id": "403484", "name": "DirecTV MLB Extra Innings (735)"}
+{"epg_id": "403485", "name": "DirecTV NHL Center Ice (769) HD"}
+{"epg_id": "403486", "name": "ESPN U"}
+{"epg_id": "403488", "name": "Discovery en Espanol"}
+{"epg_id": "403489", "name": "New England Sports Network"}
+{"epg_id": "403490", "name": "Hallmark - Eastern Feed"}
+{"epg_id": "403492", "name": "FOX Soccer Plus HD"}
+{"epg_id": "403493", "name": "GAC Family - East"}
+{"epg_id": "403495", "name": "BET Her"}
+{"epg_id": "403496", "name": "National Religious Broadcasting - East"}
+{"epg_id": "403497", "name": "DirecTV MLB Extra Innings (724)"}
+{"epg_id": "403499", "name": "Cartoon Network USA - Pacific Feed"}
+{"epg_id": "403500", "name": "RFD-TV"}
+{"epg_id": "403502", "name": "DirecTV NHL Center Ice (778) HD"}
+{"epg_id": "403503", "name": "DirecTV MLB Extra Innings (721)"}
+{"epg_id": "403504", "name": "Discovery Life Channel"}
+{"epg_id": "403506", "name": "DirecTV NHL Center Ice (784) HD"}
+{"epg_id": "403507", "name": "MGM HD (USA)"}
+{"epg_id": "403508", "name": "Azteca America - East"}
+{"epg_id": "403509", "name": "Food Network USA - Eastern Feed"}
+{"epg_id": "403510", "name": "Playboy HD"}
+{"epg_id": "403511", "name": "Cinelatino USA"}
+{"epg_id": "403512", "name": "Lifetime Network US - Eastern Feed"}
+{"epg_id": "403513", "name": "Discovery Familia"}
+{"epg_id": "403514", "name": "DirecTV NHL Center Ice (785)"}
+{"epg_id": "403515", "name": "DirecTV MLB Extra Innings (738)"}
+{"epg_id": "403517", "name": "Hustler TV USA On Demand"}
+{"epg_id": "403518", "name": "FXX USA - Eastern"}
+{"epg_id": "403519", "name": "HBO 2 - Pacific Feed"}
+{"epg_id": "403520", "name": "Showtime Next HD - Eastern"}
+{"epg_id": "403521", "name": "TMC Xtra HD - Eastern"}
+{"epg_id": "403522", "name": "HBO 2 - Eastern Feed"}
+{"epg_id": "403523", "name": "Outdoor Channel US"}
+{"epg_id": "403524", "name": "DirecTV Sports 713"}
+{"epg_id": "403525", "name": "Stadium College Sports - Pacific"}
+{"epg_id": "403526", "name": "Mexicanal - Eastern"}
+{"epg_id": "403527", "name": "CNBC USA"}
+{"epg_id": "403528", "name": "ABC (KABC) Los Angeles, CA"}
+{"epg_id": "403529", "name": "TV One"}
+{"epg_id": "403531", "name": "ESPN Deportes On Demand"}
+{"epg_id": "403532", "name": "Fox Deportes"}
+{"epg_id": "403533", "name": "DirecTV MLS Direct Kick (471)"}
+{"epg_id": "403534", "name": "ACC Network"}
+{"epg_id": "403536", "name": "FLIX - Eastern"}
+{"epg_id": "403537", "name": "Paramount+ with Showtime - Eastern Feed"}
+{"epg_id": "403538", "name": "DirecTV Sports 710"}
+{"epg_id": "403539", "name": "MBC Drama (Korean)"}
+{"epg_id": "403540", "name": "DirecTV MLB Extra Innings (733)"}
+{"epg_id": "403541", "name": "TFC - The Filipino Channel"}
+{"epg_id": "403542", "name": "ESPN College Extra 6"}
+{"epg_id": "403544", "name": "SBS (Korean)"}
+{"epg_id": "403546", "name": "Starz On Demand"}
+{"epg_id": "403547", "name": "HLN"}
+{"epg_id": "403548", "name": "CW (WDCW) District of Columbia"}
+{"epg_id": "403549", "name": "ESPNU On Demand"}
+{"epg_id": "403552", "name": "Jewish Life Television"}
+{"epg_id": "403553", "name": "Baby First TV"}
+{"epg_id": "403554", "name": "CTN - Christian Television Network"}
+{"epg_id": "403555", "name": "Science"}
+{"epg_id": "403556", "name": "C-SPAN 2"}
+{"epg_id": "403557", "name": "Big Ten Network"}
+{"epg_id": "403558", "name": "Video Rola"}
+{"epg_id": "403559", "name": "CTI-Zhong Tian Channel"}
+{"epg_id": "403560", "name": "NBC Universo - Eastern feed"}
+{"epg_id": "403561", "name": "SALE Network"}
+{"epg_id": "403562", "name": "DirecTV MLB Extra Innings (739)"}
+{"epg_id": "403563", "name": "National Geographic Wild"}
+{"epg_id": "403564", "name": "Discovery Channel (US) - Eastern Feed"}
+{"epg_id": "403565", "name": "UniMás  - Network Pacific"}
+{"epg_id": "403568", "name": "The Weather Channel"}
+{"epg_id": "403569", "name": "Big Ten Network Overflow 2"}
+{"epg_id": "403570", "name": "Impact Television Network"}
+{"epg_id": "403571", "name": "V-Me Television HD"}
+{"epg_id": "403573", "name": "Link TV"}
+{"epg_id": "403574", "name": "DirecTV NHL Center Ice (771)"}
+{"epg_id": "403575", "name": "DirecTV NHL Center Ice (780)"}
+{"epg_id": "403576", "name": "Boomerang"}
+{"epg_id": "403577", "name": "Starz Encore - Pacific"}
+{"epg_id": "403578", "name": "National Geographic US - Eastern"}
+{"epg_id": "403580", "name": "Pursuit Channel"}
+{"epg_id": "403581", "name": "FYI USA - Eastern"}
+{"epg_id": "403582", "name": "Channel 1 Russian"}
+{"epg_id": "403583", "name": "DirecTV MLB Extra Innings (745)"}
+{"epg_id": "403584", "name": "One America News Network"}
+{"epg_id": "403586", "name": "DirecTV Sports 9526"}
+{"epg_id": "403587", "name": "HBO - Pacific Feed"}
+{"epg_id": "403588", "name": "Playboy TV en espanol"}
+{"epg_id": "403589", "name": "DirecTV Sports 719"}
+{"epg_id": "403590", "name": "DirecTV NHL Center Ice (772)"}
+{"epg_id": "403591", "name": "DirecTV MLB Extra Innings (741)"}
+{"epg_id": "403592", "name": "SonLife Network"}
+{"epg_id": "403593", "name": "MTV 2 - East"}
+{"epg_id": "403594", "name": "C-SPAN"}
+{"epg_id": "403595", "name": "DirecTV NHL Center Ice (781)"}
+{"epg_id": "403596", "name": "DirecTV MLB Extra Innings (729)"}
+{"epg_id": "403597", "name": "DirecTV NHL Center Ice (783)"}
+{"epg_id": "403598", "name": "DirecTV NHL Center Ice (771) HD"}
+{"epg_id": "403599", "name": "DirecTV Sports 707"}
+{"epg_id": "403600", "name": "CMT US - Eastern Feed"}
+{"epg_id": "403601", "name": "Boomerang On Demand"}
+{"epg_id": "403602", "name": "DirecTV NHL Center Ice (773)"}
+{"epg_id": "403603", "name": "SundanceTV USA - East"}
+{"epg_id": "403604", "name": "Space City Home Network"}
+{"epg_id": "403605", "name": "Wapa America"}
+{"epg_id": "403607", "name": "DirecTV MLB Extra Innings (736)"}
+{"epg_id": "403608", "name": "DirecTV Sports 715"}
+{"epg_id": "403609", "name": "DirecTV Sports 708"}
+{"epg_id": "403610", "name": "DirecTV NHL Center Ice (775)"}
+{"epg_id": "403611", "name": "DirecTV MLB Extra Innings (725)"}
+{"epg_id": "403612", "name": "MSG Plus"}
+{"epg_id": "403613", "name": "Discovery Family Channel"}
+{"epg_id": "403614", "name": "Gol TV USA"}
+{"epg_id": "403615", "name": "TNT - Eastern Feed"}
+{"epg_id": "403616", "name": "Starz - Pacific"}
+{"epg_id": "403617", "name": "Big Ten Network Overflow 3"}
+{"epg_id": "403618", "name": "INSP"}
+{"epg_id": "403619", "name": "NBC (WNBC) New York, NY"}
+{"epg_id": "403620", "name": "Nickelodeon USA - East Feed"}
+{"epg_id": "403621", "name": "MTV Live HD"}
+{"epg_id": "403622", "name": "Colorado Rockies TV"}
+{"epg_id": "403623", "name": "QVC"}
+{"epg_id": "403626", "name": "USA Network - East Feed"}
+{"epg_id": "403627", "name": "Nickelodeon USA On Demand"}
+{"epg_id": "403628", "name": "TBN Inspire (K64FT) Alexandria, LA"}
+{"epg_id": "403629", "name": "MTV India"}
+{"epg_id": "403630", "name": "Shorts HD"}
+{"epg_id": "403631", "name": "Syfy - Eastern Feed"}
+{"epg_id": "403632", "name": "Hola TV"}
+{"epg_id": "403633", "name": "Ovation"}
+{"epg_id": "403634", "name": "NewsNation - Eastern Feed"}
+{"epg_id": "403635", "name": "CW (KFMB-TV2) San Diego, CA"}
+{"epg_id": "403636", "name": "Celebrity Shopping"}
+{"epg_id": "403637", "name": "IVC Network - International"}
+{"epg_id": "403638", "name": "DirecTV MLB Extra Innings (732)"}
+{"epg_id": "403639", "name": "ESPN College Extra 4"}
+{"epg_id": "403640", "name": "TBS - East"}
+{"epg_id": "403641", "name": "CCTV-4 America"}
+{"epg_id": "403644", "name": "Disney on Demand"}
+{"epg_id": "403645", "name": "DirecTV MLS Direct Kick (472)"}
+{"epg_id": "403646", "name": "Starz - Eastern"}
+{"epg_id": "403647", "name": "DirecTV Sports 122"}
+{"epg_id": "403648", "name": "ASPiRE TV"}
+{"epg_id": "403650", "name": "HBO Comedy HD - East"}
+{"epg_id": "403651", "name": "Showtime 2 - Eastern"}
+{"epg_id": "403652", "name": "Starz Encore - Eastern"}
+{"epg_id": "403653", "name": "VH1 - Eastern Feed"}
+{"epg_id": "403655", "name": "Nick Jr. - East"}
+{"epg_id": "403656", "name": "YES 2 Overflow"}
+{"epg_id": "403657", "name": "Justice Central"}
+{"epg_id": "403658", "name": "Telecentro"}
+{"epg_id": "403660", "name": "QVC2"}
+{"epg_id": "403661", "name": "ESPN Alternate"}
+{"epg_id": "403662", "name": "DirecTV MLB Extra Innings (731)"}
+{"epg_id": "403663", "name": "DirecTV NHL Center Ice (770) HD"}
+{"epg_id": "403664", "name": "CentroAmérica TV"}
+{"epg_id": "403665", "name": "Sony Movies"}
+{"epg_id": "403666", "name": "Comedy Central (US) - Eastern Feed"}
+{"epg_id": "403667", "name": "NFL Network"}
+{"epg_id": "403668", "name": "CNBC World"}
+{"epg_id": "403669", "name": "Oprah Winfrey Network USA Eastern"}
+{"epg_id": "403670", "name": "YES Network"}
+{"epg_id": "403672", "name": "DirecTV Sports 123"}
+{"epg_id": "403673", "name": "RCN Nuestra Tele"}
+{"epg_id": "403674", "name": "Disney Junior USA - East"}
+{"epg_id": "403675", "name": "DirecTV MLB Extra Innings (746)"}
+{"epg_id": "403676", "name": "NBA TV USA"}
+{"epg_id": "403677", "name": "MSG 2"}
+{"epg_id": "403679", "name": "Telemundo  - Pacific Feed"}
+{"epg_id": "403680", "name": "DirecTV MLB Extra Innings (722)"}
+{"epg_id": "403681", "name": "Showtime Extreme - Eastern"}
+{"epg_id": "403682", "name": "FETV (Family Entertainment Television)"}
+{"epg_id": "403683", "name": "DirecTV NHL Center Ice (775) HD"}
+{"epg_id": "403684", "name": "DirecTV Sports 714"}
+{"epg_id": "403685", "name": "DirecTV MLB Extra Innings (723)"}
+{"epg_id": "403686", "name": "Bandamax"}
+{"epg_id": "403687", "name": "Big Ten Network Overflow 1"}
+{"epg_id": "403688", "name": "DirecTV MLB Extra Innings (740)"}
+{"epg_id": "403690", "name": "Univision - Pacific Feed"}
+{"epg_id": "403691", "name": "TyC Sports"}
+{"epg_id": "403692", "name": "DirecTV Sports 716"}
+{"epg_id": "403694", "name": "Arizona Diamondbacks TV"}
+{"epg_id": "403695", "name": "Discovery Channel (US) on demand"}
+{"epg_id": "403696", "name": "Mega TV"}
+{"epg_id": "403697", "name": "Playboy"}
+{"epg_id": "403698", "name": "Revolt TV"}
+{"epg_id": "403699", "name": "Animal Planet US - East"}
+{"epg_id": "403700", "name": "DirecTV NHL Center Ice (786)"}
+{"epg_id": "403701", "name": "Mid-Atlantic Sports Network"}
+{"epg_id": "403702", "name": "Travel US - East"}
+{"epg_id": "403703", "name": "Sportsman Channel"}
+{"epg_id": "403705", "name": "VGNTV (Saigon Broadcasting Television Network)"}
+{"epg_id": "403706", "name": "DirecTV NHL Center Ice (781) HD"}
+{"epg_id": "403707", "name": "TUDN"}
+{"epg_id": "403708", "name": "ESPN Deportes"}
+{"epg_id": "403709", "name": "DirecTV NHL Center Ice (774)"}
+{"epg_id": "403710", "name": "Univision Telenovelas"}
+{"epg_id": "403713", "name": "DirecTV MLB Extra Innings (734)"}
+{"epg_id": "403714", "name": "Golf Channel USA"}
+{"epg_id": "403715", "name": "Magnolia - East"}
+{"epg_id": "403717", "name": "FX Movie Channel"}
+{"epg_id": "403718", "name": "ION  - Eastern Feed"}
+{"epg_id": "403719", "name": "ReelzChannel"}
+{"epg_id": "403720", "name": "CGTN (CCTV4)"}
+{"epg_id": "403721", "name": "NASA Public Educational Channel"}
+{"epg_id": "403723", "name": "Galavision - Eastern Feed"}
+{"epg_id": "403724", "name": "American Heroes Channel"}
+{"epg_id": "403725", "name": "Gem Shopping Network"}
+{"epg_id": "403726", "name": "Bloomberg TV USA"}
+{"epg_id": "403727", "name": "truTV USA - Eastern"}
+{"epg_id": "403728", "name": "DirecTV NHL Center Ice (779) HD"}
+{"epg_id": "403729", "name": "Paramount+ with Showtime On Demand"}
+{"epg_id": "403730", "name": "Lifetime Movies - East"}
+{"epg_id": "403731", "name": "Fusion"}
+{"epg_id": "403733", "name": "E! Entertainment USA - Eastern Feed"}
+{"epg_id": "403734", "name": "TV Chile"}
+{"epg_id": "403735", "name": "DirecTV NHL Center Ice (776) HD"}
+{"epg_id": "403736", "name": "ABP News"}
+{"epg_id": "403737", "name": "ESPN College Extra 2"}
+{"epg_id": "403738", "name": "Fox Business"}
+{"epg_id": "403739", "name": "Destination America"}
+{"epg_id": "403740", "name": "FOROtv"}
+{"epg_id": "403741", "name": "DirecTV MLB Extra Innings (737)"}
+{"epg_id": "403742", "name": "TMC (US) - Eastern Feed"}
+{"epg_id": "403743", "name": "National Geographic Mundo"}
+{"epg_id": "403744", "name": "MTV Tr3s - East"}
+{"epg_id": "403745", "name": "HITN"}
+{"epg_id": "403747", "name": "DirecTV NHL Center Ice (778)"}
+{"epg_id": "403748", "name": "MBC America (Korean)"}
+{"epg_id": "403749", "name": "DirecTV MLB Extra Innings (730)"}
+{"epg_id": "403750", "name": "Olympic Channel"}
+{"epg_id": "403751", "name": "ActionMax - Eastern"}
+{"epg_id": "403752", "name": "Jewelry Television"}
+{"epg_id": "403753", "name": "GEB America"}
+{"epg_id": "403754", "name": "NBC Sports Bay Area"}
+{"epg_id": "403755", "name": "DirecTV MLB Extra Innings (728)"}
+{"epg_id": "403757", "name": "HBO On Demand"}
+{"epg_id": "403758", "name": "TVBS (Mandarin)"}
+{"epg_id": "403759", "name": "DirecTV Sports 121"}
+{"epg_id": "403760", "name": "DirecTV MLS Direct Kick (475)"}
+{"epg_id": "403761", "name": "VICE"}
+{"epg_id": "403763", "name": "MLB San Diego Padres"}
+{"epg_id": "403764", "name": "Sur Peru - Eastern"}
+{"epg_id": "403765", "name": "DirecTV NHL Center Ice (787)"}
+{"epg_id": "403766", "name": "MoreMax  Eastern"}
+{"epg_id": "403767", "name": "DirecTV Sports 717"}
+{"epg_id": "403768", "name": "SportsNet Pittsburgh"}
+{"epg_id": "403769", "name": "Oxygen - Eastern Feed"}
+{"epg_id": "403770", "name": "NBC (KNBC) Los Angeles, CA"}
+{"epg_id": "403771", "name": "Telefe International"}
+{"epg_id": "403772", "name": "TeenNick - Eastern"}
+{"epg_id": "403774", "name": "Showtime Showcase HD - East"}
+{"epg_id": "403776", "name": "NBC Sports Boston"}
+{"epg_id": "403777", "name": "Spectrum SportsNet"}
+{"epg_id": "403781", "name": "Disney - Pacific Feed"}
+{"epg_id": "403784", "name": "DirecTV MLB Extra Innings (742)"}
+{"epg_id": "403785", "name": "MTV Classic - East"}
+{"epg_id": "403786", "name": "Starz Encore Classic - Eastern"}
+{"epg_id": "403787", "name": "NFL RedZone"}
+{"epg_id": "403788", "name": "Disney - Eastern Feed"}
+{"epg_id": "403789", "name": "DirecTV MLB Extra Innings (726)"}
+{"epg_id": "403790", "name": "CMT US On Demand"}
+{"epg_id": "403791", "name": "SHOXBET - Eastern"}
+{"epg_id": "403792", "name": "DirecTV NHL Center Ice (783) HD"}
+{"epg_id": "403793", "name": "ESPN"}
+{"epg_id": "403794", "name": "Freeform - East Feed"}
+{"epg_id": "403795", "name": "History Channel US - Eastern Feed"}
+{"epg_id": "403797", "name": "Arirang TV"}
+{"epg_id": "403798", "name": "ESPN Classics USA"}
+{"epg_id": "403799", "name": "Canal Once (Mexico)"}
+{"epg_id": "403800", "name": "Starz In Black - Eastern"}
+{"epg_id": "403802", "name": "Starz Encore on Demand"}
+{"epg_id": "403805", "name": "ABC (WABC) New York, NY"}
+{"epg_id": "403806", "name": "FOX (KTTV) Los Angeles, CA"}
+{"epg_id": "403807", "name": "CBS Sports Network USA"}
+{"epg_id": "403809", "name": "Penthouse TV USA"}
+{"epg_id": "403810", "name": "DirecTV MLB Extra Innings (747)"}
+{"epg_id": "403812", "name": "Merit Street"}
+{"epg_id": "403813", "name": "GMA/Pinoy TV"}
+{"epg_id": "403814", "name": "Smithsonian Channel USA HD"}
+{"epg_id": "403815", "name": "FX Networks East Coast"}
+{"epg_id": "403816", "name": "Game Show Network - East"}
+{"epg_id": "403818", "name": "DirecTV Sports 702"}
+{"epg_id": "403819", "name": "CNN"}
+{"epg_id": "403821", "name": "ESPN2"}
+{"epg_id": "403822", "name": "Comedy.TV"}
+{"epg_id": "403823", "name": "HBO Zone HD - East"}
+{"epg_id": "403824", "name": "Paramount Network USA - Eastern Feed"}
+{"epg_id": "403825", "name": "DirecTV MLB Extra Innings (727)"}
+{"epg_id": "403826", "name": "DirecTV Sports 711"}
+{"epg_id": "403827", "name": "TLC USA - Eastern"}
+{"epg_id": "403828", "name": "DirecTV NHL Center Ice (777)"}
+{"epg_id": "403829", "name": "Cinemax - Eastern HD"}
+{"epg_id": "403830", "name": "Dominicana"}
+{"epg_id": "403831", "name": "Motor Trend HD"}
+{"epg_id": "403832", "name": "The Cooking Channel"}
+{"epg_id": "403833", "name": "CNN on demand"}
+{"epg_id": "403834", "name": "The Tennis Channel"}
+{"epg_id": "403835", "name": "De Pelicula Clasico"}
+{"epg_id": "403836", "name": "MLB Network"}
+{"epg_id": "403837", "name": "Disney XD USA - Eastern Feed"}
+{"epg_id": "403838", "name": "AMC - Eastern Feed"}
+{"epg_id": "403839", "name": "POP - East"}
+{"epg_id": "403840", "name": "God TV USA"}
+{"epg_id": "403842", "name": "Mid-Atlantic Sports Network 2"}
+{"epg_id": "403843", "name": "History Channel Espanol - Eastern"}
+{"epg_id": "403844", "name": "HBO Latino (HBO 7) - Eastern"}
+{"epg_id": "403845", "name": "SHOPHQ"}
+{"epg_id": "403846", "name": "DirecTV NHL Center Ice (770)"}
+{"epg_id": "403847", "name": "Nicktoons - East"}
+{"epg_id": "403849", "name": "CBS (WCBS) New York, NY"}
+{"epg_id": "403850", "name": "TVV TV Venezula - Eastern"}
+{"epg_id": "403851", "name": "Showtime Women HD - Eastern"}
+{"epg_id": "403853", "name": "Caracol TV Internacional"}
+{"epg_id": "403854", "name": "Cinemax - Eastern Feed"}
+{"epg_id": "403855", "name": "ESPN College Extra 5"}
+{"epg_id": "403856", "name": "DirecTV Sports 720"}
+{"epg_id": "403857", "name": "Daystar  - Network"}
+{"epg_id": "403858", "name": "FOX (WNYW) New York, NY"}
+{"epg_id": "403859", "name": "DirecTV NHL Center Ice (772) HD"}
+{"epg_id": "403860", "name": "Phoenix InfoNews"}
+{"epg_id": "403861", "name": "Starz Encore Black - Eastern"}
+{"epg_id": "403862", "name": "DirecTV NHL Center Ice (776)"}
+{"epg_id": "403863", "name": "DirecTV MLS Direct Kick (474)"}
+{"epg_id": "403864", "name": "DirecTV Sports 701"}
+{"epg_id": "403865", "name": "DirecTV Sports 709"}
+{"epg_id": "403866", "name": "Stadium College Sports - Central"}
+{"epg_id": "403867", "name": "ESPN College Extra 3"}
+{"epg_id": "403868", "name": "Sony Cine"}
+{"epg_id": "403869", "name": "DirecTV Sports 124"}
+{"epg_id": "403870", "name": "ESPN2 (Alternate)"}
+{"epg_id": "403872", "name": "ESPN On Demand"}
+{"epg_id": "403873", "name": "Starz Comedy HD - Eastern"}
+{"epg_id": "403875", "name": "Univision - Eastern Feed"}
+{"epg_id": "403876", "name": "Paramount+ with Showtime  West"}
+{"epg_id": "403878", "name": "LOGO - East"}
+{"epg_id": "403879", "name": "TV Land - Eastern"}
+{"epg_id": "403880", "name": "Investigation Discovery USA - Eastern"}
+{"epg_id": "403882", "name": "Root Sports Northwest"}
+{"epg_id": "403883", "name": "DirecTV NHL Center Ice (782) HD"}
+{"epg_id": "403884", "name": "ESPN College Extra 7"}
+{"epg_id": "403885", "name": "El Rey Network"}
+{"epg_id": "403886", "name": "HDNet Movies On Dmenad"}
+{"epg_id": "403887", "name": "NBC Sports California"}
+{"epg_id": "403888", "name": "SEC Network Alternate"}
+{"epg_id": "403889", "name": "Starz Cinema HD - Eastern"}
+{"epg_id": "403890", "name": "Starz Encore Suspense - Eastern"}
+{"epg_id": "403891", "name": "DirecTV NHL Center Ice (777) HD"}
+{"epg_id": "403892", "name": "AccuWeather"}
+{"epg_id": "403893", "name": "Shop LC (WLWT3) Cincinnati, OH"}
+{"epg_id": "403894", "name": "MSG - Syracuse"}
+{"epg_id": "403895", "name": "BBC America - East"}
+{"epg_id": "403896", "name": "ESPN College Extra 8"}
+{"epg_id": "403897", "name": "Bravo USA - Eastern Feed"}
+{"epg_id": "403898", "name": "Cine Estelar"}
+{"epg_id": "403899", "name": "Starz Edge - Eastern"}
+{"epg_id": "403900", "name": "DirecTV MLS Direct Kick (477)"}
+{"epg_id": "403901", "name": "SEC Network"}
+{"epg_id": "403902", "name": "Turner Classic Movies USA"}
+{"epg_id": "403903", "name": "Fox News"}
+{"epg_id": "403905", "name": "ESPN College Extra 1"}
+{"epg_id": "403906", "name": "Independent Film Channel US"}
+{"epg_id": "403908", "name": "Fox Sports 1"}
+{"epg_id": "403909", "name": "UP"}
+{"epg_id": "403912", "name": "NBC Sports Bay Area/California Plus HD"}
+{"epg_id": "403913", "name": "NewsMax TV"}
+{"epg_id": "403914", "name": "DirecTV Sports 712"}
+{"epg_id": "403915", "name": "BYU (Brigham Young University)"}
+{"epg_id": "403916", "name": "MSG (Madison Square Gardens)"}
+{"epg_id": "403917", "name": "TBN  - Trinity Broadcasting Network - East"}
+{"epg_id": "403918", "name": "DirecTV MLB Extra Innings (743)"}
+{"epg_id": "403919", "name": "Prime TNF"}
+{"epg_id": "403920", "name": "DirecTV NHL Center Ice (782)"}
+{"epg_id": "403921", "name": "MTV USA - Eastern Feed"}
+{"epg_id": "403922", "name": "AXS TV USA HD"}
+{"epg_id": "403923", "name": "BET - Eastern Feed"}
+{"epg_id": "403925", "name": "Perú Mágico"}
+{"epg_id": "403926", "name": "HBO - Eastern Feed"}
+{"epg_id": "403927", "name": "FOX Soccer Plus"}
+{"epg_id": "403928", "name": "ESPN News"}
+{"epg_id": "403929", "name": "Altitude Sports - Denver"}
+{"epg_id": "403930", "name": "De Pelicula"}
+{"epg_id": "403932", "name": "Enlace"}
+{"epg_id": "403936", "name": "Playboy On Demand"}
+{"epg_id": "403937", "name": "TV Globo"}
+{"epg_id": "403939", "name": "Cinemax - Pacific Feed"}
+{"epg_id": "403940", "name": "Freeform On Demand"}
+{"epg_id": "403941", "name": "5 Star Max - Eastern"}
+{"epg_id": "403942", "name": "DirecTV MLS Direct Kick (478)"}
+{"epg_id": "403943", "name": "TVBV (Vietnamese)"}
+{"epg_id": "403944", "name": "NHL Network USA Alternate"}
+{"epg_id": "403947", "name": "DirecTV NHL Center Ice (784)"}
+{"epg_id": "403948", "name": "DirecTV NHL Center Ice (780) HD"}
+{"epg_id": "403949", "name": "GMA Life TV"}
+{"epg_id": "403950", "name": "HDNet Movies HD"}
+{"epg_id": "403951", "name": "Starz Encore Westerns - Eastern"}
+{"epg_id": "403953", "name": "HGTV USA - Eastern Feed"}
+{"epg_id": "403954", "name": "Pasiones USA"}
+{"epg_id": "403955", "name": "New England Sports Network Plus"}
+{"epg_id": "403956", "name": "Marquee Sports Network"}
+{"epg_id": "403957", "name": "DirecTV NHL Center Ice (773) HD"}
+{"epg_id": "403958", "name": "Stadium College Sports - Atlantic"}
+{"epg_id": "403959", "name": "CNN Español"}
+{"epg_id": "405242", "name": "DUCKTV.us"}
+{"epg_id": "405243", "name": "A and E US - Eastern Feed"}
+{"epg_id": "405244", "name": "Crime and Investigation Network USA HD"}
+{"epg_id": "405245", "name": "Great American Family"}
+{"epg_id": "405246", "name": "Starz Kids and Family - Eastern"}
+{"epg_id": "405439", "name": "ScreenPix Westerns"}
+{"epg_id": "405440", "name": "Family Movie Classics (FMC)"}
+{"epg_id": "405441", "name": "ScreenPix Action"}
+{"epg_id": "405442", "name": "ScreenPix Voices"}
+{"epg_id": "405558", "name": "Blaze TV"}
+{"epg_id": "405559", "name": "Vegas Stats and Information Network (VSIN)"}
+{"epg_id": "405560", "name": "ScreenPix"}
+{"epg_id": "405627", "name": "Aapka Colors"}
+{"epg_id": "405729", "name": "BBC World News North America (BBCWN)"}
+{"epg_id": "405730", "name": "BET Gospel"}
+{"epg_id": "405731", "name": "Dish Zona"}
+{"epg_id": "405732", "name": "Univisión Network (East)"}
+{"epg_id": "405733", "name": "BET Soul"}
+{"epg_id": "405734", "name": "IFC HDTV (East)"}
+{"epg_id": "405735", "name": "The Movie Channel HDTV (East)"}
+{"epg_id": "405909", "name": "Willow Xtra"}
+{"epg_id": "406040", "name": "WE (Women's Entertainment) - Eastern"}
+{"epg_id": "406041", "name": "America's Auction Channel"}
+{"epg_id": "406043", "name": "Zee TV USA"}
+{"epg_id": "406439", "name": "and TV HD USA"}
+{"epg_id": "406590", "name": "QVC3"}
+{"epg_id": "407529", "name": "CSHP Celebrity Shopping Network"}
+{"epg_id": "408011", "name": "Law and Crime"}
+{"epg_id": "408095", "name": "HSN 2"}
+{"epg_id": "408661", "name": "News 12 New Jersey"}
+{"epg_id": "408662", "name": "Tastemade Travel Channel"}
+{"epg_id": "408704", "name": "Lifetime Real Women (LRW)"}
+{"epg_id": "408736", "name": "WFTT Scientology Network HDTV"}
+{"epg_id": "409470", "name": "AdultSwim com Cartoon Network"}
+{"epg_id": "410334", "name": "Salem News Channel (SNC)"}
+{"epg_id": "410798", "name": "Scares by Shudder"}
+{"epg_id": "412082", "name": "Circle Country"}
+{"epg_id": "412083", "name": "SportsNet Pittsburgh+"}
+{"epg_id": "412762", "name": "Sony KAL"}
+{"epg_id": "413090", "name": "portsNet Pittsburgh+"}
+{"epg_id": "413091", "name": "Pure Flix TV"}
+{"epg_id": "413202", "name": "NBA League Pass 10"}
+{"epg_id": "413203", "name": "NBA League Pass 5"}
+{"epg_id": "413204", "name": "NBA League Pass 8"}
+{"epg_id": "413205", "name": "NBA League Pass 7"}
+{"epg_id": "413206", "name": "NBA League Pass 2"}
+{"epg_id": "413207", "name": "NBA League Pass 3"}
+{"epg_id": "413208", "name": "NBA League Pass 9"}
+{"epg_id": "413209", "name": "NBA League Pass 6"}
+{"epg_id": "413210", "name": "NBA League Pass 4"}
+{"epg_id": "413211", "name": "The Cowgirl Channel"}
+{"epg_id": "413267", "name": "MGM Presents Westerns"}
+{"epg_id": "413268", "name": "MGM Presents Horror"}
+{"epg_id": "413269", "name": "MGM Presents"}
+{"epg_id": "413270", "name": "MGM Presents Action"}
+{"epg_id": "413321", "name": "NBA League Pass 1"}
+{"epg_id": "416888", "name": "WWE Network"}
+{"epg_id": "418066", "name": "Cable News Network International (CNNI)"}
+{"epg_id": "418726", "name": "MotorTrend FAST TV"}
+{"epg_id": "419129", "name": "Bon Appétit TV"}
+{"epg_id": "421060", "name": "CINEVAULT"}
+{"epg_id": "421061", "name": "NECN"}
+{"epg_id": "421062", "name": "CINEVAULT Westerns"}
+{"epg_id": "427997", "name": "Cinevault Classics"}
+{"epg_id": "428455", "name": "Starz Encore Family - Eastern"}
+{"epg_id": "428456", "name": "PIXL"}
+{"epg_id": "428457", "name": "beIN Sport USA"}
+{"epg_id": "428934", "name": "The First"}
+{"epg_id": "428935", "name": "Racer Network"}
+{"epg_id": "429242", "name": "NBC Sports"}
+{"epg_id": "430728", "name": "Great American Adventures"}
+{"epg_id": "430872", "name": "Tastemade Food and More"}
+{"epg_id": "432780", "name": "NBC Chicago (Live Stream)"}
+{"epg_id": "433302", "name": "Tastemade"}
+{"epg_id": "435991", "name": "FilmRise True Crime"}
+{"epg_id": "440244", "name": "Hallmark Family HDTV (HALDRHD)"}
+{"epg_id": "441995", "name": "FM Fuse Music"}
+{"epg_id": "442719", "name": "The Film Detective"}
+{"epg_id": "443645", "name": "Tastemade Home"}
+{"epg_id": "443941", "name": "Tastemade Travel"}
+{"epg_id": "444413", "name": "Audience Network"}
+{"epg_id": "445038", "name": "3ABN Radio Network"}
+{"epg_id": "445039", "name": "MeTV Toons"}
+{"epg_id": "445216", "name": "TYT"}
+{"epg_id": "446098", "name": "SONYHD"}
+{"epg_id": "448548", "name": "Hollywood Suite 90s"}
+{"epg_id": "448806", "name": "Hollywood Suite 00s"}
+{"epg_id": "452109", "name": "AFN news"}
+{"epg_id": "452110", "name": "AFN movie"}
+{"epg_id": "452111", "name": "AFN family/AFN pulse"}
+{"epg_id": "452112", "name": "AFN sports"}
+{"epg_id": "452113", "name": "AFN prime Pacific"}
+{"epg_id": "452114", "name": "AFN spectrum"}
+{"epg_id": "452115", "name": "AFN prime Atlantic"}
+{"epg_id": "452116", "name": "AFN sports2"}
+{"epg_id": "8420", "name": "OuterMax - Eastern"}
+{"epg_id": "204318", "name": "Great American Faith and Living"}
+{"epg_id": "403545", "name": "ThrillerMax - East"}
+{"epg_id": "403775", "name": "Big Ten Network Overflow 4"}
+{"epg_id": "403783", "name": "HBO Family - Eastern Feed"}
+{"epg_id": "403933", "name": "HBO Family - Pacific Feed"}
+{"epg_id": "403938", "name": "MovieMax (Max 6) - East"}
+{"epg_id": "403625", "name": "Playboy Interactive"}
+{"epg_id": "403693", "name": "Big Ten Network OnDemand"}
+{"epg_id": "403711", "name": "TruTV on Demand"}
+{"epg_id": "403817", "name": "Comedy Central on Demand"}
+{"epg_id": "403848", "name": "Fuse On Demand"}

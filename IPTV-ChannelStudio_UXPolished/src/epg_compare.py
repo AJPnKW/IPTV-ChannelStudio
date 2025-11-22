@@ -1,0 +1,1 @@
+# Compare script (UX aligned)
